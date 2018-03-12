@@ -1,0 +1,1 @@
+&copy; 2018 - Andrew Barret-Sprot, George Elliot-Hunter, Lloyd Pearson, Tom Eccles
