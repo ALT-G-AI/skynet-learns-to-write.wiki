@@ -1,5 +1,5 @@
 ## Quickstart
-To get a numpy sparse array of one-hot encoded words, use get_data() in data_module/get_data.py
+To get a numpy sparse array of one-hot encoded words, use ```get_data()``` in ```data_module/get_data.py``` (currently in the ```tom/data``` branch).
 
 ## Data in this repository
 The data files are rather large so rather than filling the whole git repo with uncompressed text they are compressed in the data folder in plaintext-olddata.tar.gz 
