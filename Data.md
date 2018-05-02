@@ -1,6 +1,3 @@
-## Quickstart
-To get a numpy sparse array of one-hot encoded words, use ```get_data()``` in ```data_module/get_data.py``` (currently in the ```tom/data``` branch).
-
 ## Data in this repository
 There are two data sources in this repository. The source of this data is from a [Kaggle Competition](https://www.kaggle.com/c/spooky-author-identification)
 
